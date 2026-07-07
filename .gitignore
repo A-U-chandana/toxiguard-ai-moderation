@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+env/
+.venv/
+
+# Secrets
+.env
+
+# React / Node
+node_modules/
+dist/
+
+# Large datasets
+train.csv
+test.csv
+*.zip
+
+# IDE files
+.vscode/
+.windsurf/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
